@@ -43,7 +43,7 @@
           <p class="funnel-eyebrow">YOUR COMPLIMENTARY CONCEPT</p>
           <h2>See what your business could look like.</h2>
           <p class="funnel-lead">Tell us a little about your beauty business. A.C.E will review what you share and prepare a tailored website direction for you.</p>
-          <a class="funnel-button landing-concept-button" href="https://acetailored.co.uk/acquisition/beauty-paid/">Start my Complimentary Concept <span aria-hidden="true">→</span></a>
+          <a class="funnel-button landing-concept-button" href="https://acetailored.co.uk/beauty/concept-questionnaire/">Start my Complimentary Concept <span aria-hidden="true">→</span></a>
           <p class="funnel-fine">A tailored preview, made for your business. No payment. No obligation. It is not a completed free website.</p>
         </div>
       </section>
@@ -59,7 +59,7 @@
               <p>A.C.E gives your customers one clear place to understand your services, trust your business and take the next step — even while you are busy with the client in front of you.</p>
               <p class="landing-no-obligation">You run your business. We take care of the website.</p>
               <p>Your Complimentary Concept lets you see a possible direction before deciding whether A.C.E Complete is right for you.</p>
-              <a class="funnel-button landing-offer-action" href="https://acetailored.co.uk/acquisition/beauty-paid/">Start my Complimentary Concept <span aria-hidden="true">→</span></a>
+              <a class="funnel-button landing-offer-action" href="https://acetailored.co.uk/beauty/concept-questionnaire/">Start my Complimentary Concept <span aria-hidden="true">→</span></a>
             </div>
           </div>
         </div>
@@ -96,7 +96,7 @@
           <p class="funnel-eyebrow">YOUR NEXT STEP</p>
           <h2>Start with a tailored preview of your business.</h2>
           <p class="funnel-lead">Share a little about your business. A.C.E will review your answers before preparing a website direction for you to consider.</p>
-          <a class="funnel-button landing-concept-button" href="https://acetailored.co.uk/acquisition/beauty-paid/">Start my Complimentary Concept <span aria-hidden="true">→</span></a>
+          <a class="funnel-button landing-concept-button" href="https://acetailored.co.uk/beauty/concept-questionnaire/">Start my Complimentary Concept <span aria-hidden="true">→</span></a>
           <p class="funnel-fine">No payment. No obligation. No order is created here.</p>
         </div>
       </section>
@@ -135,7 +135,7 @@
     <div class="funnel-action" data-persistent-action>
       <p>No payment. No obligation.</p>
       <button type="button" class="funnel-back" data-step-back hidden>Back</button>
-      <a class="funnel-button" href="https://acetailored.co.uk/acquisition/beauty-paid/">Start my Complimentary Concept <span aria-hidden="true">→</span></a>
+      <a class="funnel-button" href="https://acetailored.co.uk/beauty/concept-questionnaire/">Start my Complimentary Concept <span aria-hidden="true">→</span></a>
     </div>
     <script>
       const endpoint = 'https://acetailored.co.uk/acquisition/analytics/v1/event';
@@ -144,7 +144,7 @@
       const allow = document.querySelector('[data-ace-measurement-allow]');
       const decline = document.querySelector('[data-ace-measurement-decline]');
       const withdraw = document.querySelector('[data-ace-measurement-withdraw]');
-      const links = [...document.querySelectorAll('a[href="https://acetailored.co.uk/acquisition/beauty-paid/"]')];
+      const links = [...document.querySelectorAll('a[href="https://acetailored.co.uk/beauty/concept-questionnaire/"]')];
       const read = () => { try { return JSON.parse(sessionStorage.getItem(key) || 'null'); } catch { return null; } };
       const write = value => sessionStorage.setItem(key, JSON.stringify(value));
       const attribution = () => { const q = new URLSearchParams(location.search); return Object.fromEntries(['utm_source','utm_medium','utm_campaign','utm_content','utm_term','campaign_id'].map(k=>[k,q.get(k)]).filter(([,v])=>v)); };
